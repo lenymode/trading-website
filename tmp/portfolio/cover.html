@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ELP Markets Website Redesign — Portfolio Cover</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; }
+    body {
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 78% 18%, rgba(213, 165, 79, .18), transparent 30%),
+        linear-gradient(135deg, #090a0b, #17191a);
+      color: #f5f2eb;
+      font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+    }
+    .cover {
+      position: relative;
+      display: grid;
+      width: 1600px;
+      height: 1200px;
+      padding: 92px;
+      grid-template-columns: 470px 1fr;
+      gap: 70px;
+      align-items: center;
+    }
+    .cover::before {
+      position: absolute;
+      inset: 0;
+      opacity: .14;
+      background-image:
+        linear-gradient(rgba(255,255,255,.11) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.11) 1px, transparent 1px);
+      background-size: 80px 80px;
+      content: "";
+      mask-image: linear-gradient(90deg, transparent, #000);
+    }
+    .copy, .visual { position: relative; z-index: 1; }
+    .eyebrow {
+      display: flex;
+      margin: 0 0 30px;
+      gap: 14px;
+      align-items: center;
+      color: #d5a54f;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { width: 42px; height: 2px; background: currentColor; content: ""; }
+    h1 {
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: 82px;
+      font-weight: 400;
+      letter-spacing: -.055em;
+      line-height: .98;
+    }
+    h1 em { color: #e1b660; font-weight: 400; }
+    .summary {
+      max-width: 420px;
+      margin: 34px 0 0;
+      color: #aaa9a4;
+      font-size: 22px;
+      line-height: 1.55;
+    }
+    .tags { display: flex; margin-top: 40px; gap: 10px; flex-wrap: wrap; }
+    .tags span {
+      padding: 10px 14px;
+      border: 1px solid rgba(213,165,79,.35);
+      color: #ddd8ce;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .visual { perspective: 1700px; }
+    .browser {
+      overflow: hidden;
+      border: 1px solid rgba(232,190,111,.5);
+      border-radius: 20px;
+      background: #111;
+      box-shadow: 0 60px 110px rgba(0,0,0,.55), 0 0 70px rgba(213,165,79,.08);
+      transform: rotateY(-7deg) rotateX(2deg);
+      transform-origin: center;
+    }
+    .browser-bar {
+      display: flex;
+      height: 58px;
+      padding: 0 22px;
+      gap: 10px;
+      align-items: center;
+      background: #202223;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .dot { width: 11px; height: 11px; border-radius: 50%; background: #d5a54f; opacity: .75; }
+    .address {
+      display: flex;
+      width: 58%;
+      height: 27px;
+      margin-left: 18px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 20px;
+      background: #111314;
+      color: #777;
+      font-size: 11px;
+      letter-spacing: .06em;
+    }
+    .screen {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: top;
+    }
+    .badge {
+      position: absolute;
+      right: -30px;
+      bottom: -42px;
+      display: grid;
+      width: 190px;
+      height: 190px;
+      padding: 25px;
+      place-content: center;
+      border: 1px solid rgba(0,0,0,.25);
+      border-radius: 50%;
+      background: #d5a54f;
+      color: #12100c;
+      text-align: center;
+      box-shadow: 0 28px 70px rgba(0,0,0,.45);
+    }
+    .badge strong { font-family: Georgia, serif; font-size: 46px; line-height: .9; }
+    .badge span { margin-top: 10px; font-size: 11px; font-weight: 900; letter-spacing: .15em; text-transform: uppercase; }
+    .footer-note {
+      position: absolute;
+      left: 92px;
+      bottom: 56px;
+      z-index: 1;
+      color: #777875;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <main class="cover">
+    <section class="copy">
+      <p class="eyebrow">Website redesign</p>
+      <h1>Ellipsys<br>Financial<br><em>Markets.</em></h1>
+      <p class="summary">A premium, responsive trading experience built around trust, clarity and confident market access.</p>
+      <div class="tags">
+        <span>UI/UX</span>
+        <span>Responsive</span>
+        <span>Fintech</span>
+      </div>
+    </section>
+    <section class="visual">
+      <div class="browser">
+        <div class="browser-bar">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="address">elpmarkets.com</span>
+        </div>
+        <img class="screen" src="elp-markets-hero.png" alt="">
+      </div>
+      <div class="badge"><strong>15</strong><span>Years of excellence</span></div>
+    </section>
+    <p class="footer-note">Portfolio case study · 2026</p>
+  </main>
+</body>
+</html>
